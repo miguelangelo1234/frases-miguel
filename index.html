@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paz e Motivação</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Controles de áudio -->
+    <div class="audio-controls">
+        <button id="playBtn">🎵 Ligar Música</button>
+        <button id="pauseBtn">⏸️ Pausar</button>
+        <audio id="bgMusic" loop>
+            <source src="loneliness-of-the-winner-110416.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+        </audio>
+    </div>
+
+    <div class="container">
+        <h1>Reflexões</h1>
+        
+        <div class="frase1">
+            <p>"O silêncio é o berço da paz interior."</p>
+        </div>
+        
+        <div class="frase2">
+            <p>"Respire fundo e encontre calma no momento presente."</p>
+        </div>
+        
+        <div class="frase3">
+            <p>"A simplicidade é o maior tesouro."</p>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('bgMusic');
+        const playBtn = document.getElementById('playBtn');
+        const pauseBtn = document.getElementById('pauseBtn');
+
+        playBtn.addEventListener('click', () => {
+            audio.play();
+        });
+
+        pauseBtn.addEventListener('click', () => {
+            audio.pause();
+        });
+    </script>
+</body>
+</html>
